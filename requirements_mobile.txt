@@ -1,0 +1,27 @@
+# B.U.D.D.Y Mobile Assistant - Requirements.txt
+# For Streamlit Cloud or local deployment
+
+# Core
+streamlit>=1.28.0
+python-dotenv>=1.0.0
+
+# AI
+google-generativeai>=0.3.0
+
+# Web Search
+duckduckgo-search>=6.0.0
+
+# System Info
+psutil>=5.9.0
+
+# QR Code generation
+qrcode>=7.4.0
+pillow>=10.0.0
+
+# Utilities
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+
+# Optional - for advanced features
+# playwright>=1.40.0  # Browser automation
+# pypdf2>=3.0.0       # PDF processing
